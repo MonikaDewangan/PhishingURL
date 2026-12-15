@@ -63,6 +63,7 @@ Random Forest achieved higher scores across all four evaluation metrics in this 
 - Python
 - Pandas
 - NumPy
+- Matplotlib
 - Scikit-learn
 - Machine Learning
 - Jupyter Notebook
