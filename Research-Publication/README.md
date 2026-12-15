@@ -69,7 +69,7 @@ Random Forest achieved higher scores across all four evaluation metrics in this 
 
 ### 📎 Publication Documents
 
-- [Published Research Paper](PhishGuard_AI_Research_Paper.pdf)
+- [Published Research Paper](Research_Paper.pdf)
 - [IJRPR Publication Certificate](IJRPR_Publication_Certificate.pdf)
 
 ### 🔮 Future Scope
