@@ -67,16 +67,19 @@ The dataset contains URL and website-related features used to train and evaluate
 
 ## 📂 Project Structure
 
-```text
-SafeLink/
+PhishingURL/
 │
-├── app.py                  # Streamlit application
-├── phishing_model.pkl      # Trained ML model
-├── phishing_dataset.csv     # Dataset
-├── safelink.ipynb           # Model training notebook
-├── requirements.txt         # Project dependencies
-└── README.md                # Project documentation
-```
+├── Research-Publication/
+│   ├── README.md
+│   ├── Research_Paper.pdf
+│   └── IJRPR_Publication_Certificate.pdf
+│
+├── Phishing_Websites_Data.csv/
+├── README.md
+├── app.py
+├── phishing_model.pkl
+├── requirement.txt
+└── safelink.ipynb
 
 ---
 
