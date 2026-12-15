@@ -48,6 +48,23 @@ SafeLink follows a simple machine learning workflow:
 
 ---
 
+## 📊 Dataset Description
+
+The dataset used in this project was obtained from Kaggle.
+
+- **Source:** Kaggle
+- **Total Records:** 11,055
+- **Total Columns:** 31
+- **Predictor Features:** 30 numerical features
+- **Target Variable:** Label
+- **Missing Values:** 0
+
+🔗 **Dataset Source:** [View Dataset on Kaggle](https://www.kaggle.com/datasets/sai10py/phishing-websites-data/data)
+
+The dataset contains URL and website-related features used to train and evaluate the machine learning classification models.
+
+---
+
 ## 📂 Project Structure
 
 ```text
