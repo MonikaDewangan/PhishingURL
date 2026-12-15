@@ -67,6 +67,7 @@ The dataset contains URL and website-related features used to train and evaluate
 
 ## 📂 Project Structure
 
+```text
 PhishingURL/
 │
 ├── Research-Publication/
@@ -74,12 +75,14 @@ PhishingURL/
 │   ├── Research_Paper.pdf
 │   └── IJRPR_Publication_Certificate.pdf
 │
-├── Phishing_Websites_Data.csv/
+├── Phishing_Websites_Data.csv
+│
 ├── README.md
 ├── app.py
 ├── phishing_model.pkl
 ├── requirement.txt
 └── safelink.ipynb
+```
 
 ---
 
