@@ -76,7 +76,6 @@ PhishingURL/
 │   └── IJRPR_Publication_Certificate.pdf
 │
 ├── Phishing_Websites_Data.csv
-│
 ├── README.md
 ├── app.py
 ├── phishing_model.pkl
